@@ -13,7 +13,7 @@ India's economy is large, but how does it compare with the other BRICS countries
   - Infant mortality rate
   - Life expectancy at birth
   - Measles immunisation (% of children aged 12-23 months)
-  - Tuberculosis incidence and deaths
+  - Tuberculosis deaths and drug-resistant TB
   - Health spending as a share of GDP
 
 For each indicator, the report charts trends across the five countries (mostly 1990-2020) and compares India with the best-performing country.
@@ -29,7 +29,3 @@ For each indicator, the report charts trends across the five countries (mostly 1
 ## Data
 
 World Bank World Development Indicators
-
-## Tools
-
-Excel (charts and data preparation)
